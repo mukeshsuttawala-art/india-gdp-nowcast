@@ -1,0 +1,4 @@
+Vintage,RMSE (% pts),MAE (% pts)
+Month 1 (Day 30 / ~21 Trading Days),1.373,1.21
+Month 2 (Day 60 / ~42 Trading Days),1.347,1.098
+Month 3 (Day 90 / Full Quarter),1.735,1.223
